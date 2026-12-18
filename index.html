@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grocery Store – Fresh Grocery Shopping</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <div><a href="#">About Us</a><a href="#">My Account</a><a href="#">Wishlist Order</a><a href="#">Tracking</a></div>
+  <div class="promo-msg">35% Exclusive discount plus free next day delivery, excludes sale</div>
+  <div><a href="#">English</a><a href="#">EN</a><a href="#">Sign In</a></div>
+</div></div>
+
+<header class="header"><div class="wrap">
+  <a href="#" class="logo">🍃 Bihari<span>Brand</span></a>
+  <form class="search" onsubmit="return false"><input type="text" placeholder="Search..."><button aria-label="Search">🔍</button></form>
+  <div class="hicons"><a href="#">⇄ Compare</a><a href="#">♡ Wishlist</a><a href="#" id="cartLink">🛒 Cart (<b id="cartCount">0</b>)</a><a href="#">👤 Account</a></div>
+</div>
+<nav class="nav"><div class="wrap">
+  <select><option>Browse All Categories</option><option>Fruits</option><option>Vegetables</option><option>Juices</option></select>
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+  <ul id="menu"><li><a href="#">🔥 HOT DEALS</a></li><li><a class="active" href="#">HOME</a></li><li><a href="#">ABOUT</a></li><li><a href="#shop">SHOP</a></li><li><a href="#">VENDORS</a></li><li><a href="#">MEGA</a></li><li><a href="#">MENU</a></li><li><a href="#">BLOG</a></li><li><a href="#">PAGES</a></li><li><a href="#contact">CONTACT</a></li></ul>
+  <div class="phone">📞 1900888123</div>
+</div></nav>
+</header>
+
+<section class="hero"><div class="wrap hero-in">
+  <div class="hero-text">
+    <h1>Tasty Packed <em>Snacks</em></h1>
+    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+    <a href="#shop" class="btn">VIEW MORE</a>
+  </div>
+  <div class="hero-img" id="heroImg"></div>
+</div>
+<div class="wrap"><div class="features">
+  <div><span>🥗</span><b>Grocery</b><small>Fresh grocery delivered</small></div>
+  <div><span>🍲</span><b>Salads</b><small>Fresh grocery delivered</small></div>
+  <div><span>🛒</span><b>Cart Value</b><small>Fresh grocery delivered</small></div>
+  <div><span>🎧</span><b>Support</b><small>Fresh grocery delivered</small></div>
+</div></div>
+</section>
+
+<section class="wrap promos">
+  <div class="promo"><i>Crunchy &amp; Tasty</i><h3>CHIPS &amp; NAMKEEN</h3><small>Best For Snacking</small><a class="btn sm" href="#shop">VIEW MORE</a><span class="off">30%<br>OFF</span><span class="pe" id="pe1"></span></div>
+<div class="promo"><i>Sweet Treats</i><h3>BISCUITS &amp; COOKIES</h3><small>Best For Tea Time</small><a class="btn sm" href="#shop">VIEW MORE</a><span class="off">20%<br>OFF</span><span class="pe" id="pe2"></span></div>
+<div class="promo"><i>Ready To Cook</i><h3>NOODLES &amp; MASALA</h3><small>Best For Quick Meals</small><a class="btn sm" href="#shop">VIEW MORE</a><span class="off">30%<br>OFF</span><span class="pe" id="pe3"></span></div>
+</section>
+
+<section class="cats">
+  <div class="wrap">
+    <h2 class="title"><i>Certainly Popular</i><span>Shop By Category</span></h2>
+    <div class="slider-wrap">
+      <button class="arrow l" data-target="catTrack" data-dir="-1">‹</button>
+      <div class="track" id="catTrack"></div>
+      <button class="arrow r" data-target="catTrack" data-dir="1">›</button>
+    </div>
+    <div class="center"><a href="#" class="btn">VIEW MORE</a></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="shop">
+  <h2 class="title"><i>Certainly Popular</i><span>Daily Best Sells</span></h2>
+  <div class="tabs" id="tabs">
+    <button class="on" data-tab="snack">CHIPS &amp; NAMKEEN</button><button data-tab="biscuit">BISCUITS</button><button data-tab="noodle">NOODLES</button><button data-tab="masala">MASALA</button><button data-tab="drink">TEA &amp; DRINKS</button>
+  </div>
+  <div class="slider-wrap">
+    <button class="arrow l" data-target="bestTrack" data-dir="-1">‹</button>
+    <div class="track products" id="bestTrack"></div>
+    <button class="arrow r" data-target="bestTrack" data-dir="1">›</button>
+  </div>
+</section>
+
+<section class="video"><div class="vtxt"><i>Organic Products</i><h2>EVERYDAY</h2><h3>Fresh &amp; Clean</h3>
+  <button class="play" id="playBtn" aria-label="Play video">▶</button></div></section>
+
+<section class="wrap sec organic">
+  <div>
+    <h2 class="title"><i>No Chemicals &amp; No Pesticides</i><span>Fresh Organic Products</span></h2>
+    <div class="olist" id="olist"></div>
+  </div>
+  <aside class="deal">
+    <h3>Deal of the Day</h3>
+    <p>Nulla semper accumsan magna at ultrices. Aenean at varius purus. Nulla egestas.</p>
+    <div class="count"><div><b id="d">154</b>DAYS</div><div><b id="h">18</b>HRS</div><div><b id="m">47</b>MINS</div><div><b id="s">00</b>SECS</div></div>
+    <a href="#shop" class="btn sm">VIEW MORE</a>
+  </aside>
+</section>
+
+<section class="wrap sec">
+  <h2 class="title"><i>Certainly Popular</i><span>Top Selling Products</span></h2>
+  <div class="slider-wrap">
+    <button class="arrow l" data-target="topTrack" data-dir="-1">‹</button>
+    <div class="track products" id="topTrack"></div>
+    <button class="arrow r" data-target="topTrack" data-dir="1">›</button>
+  </div>
+</section>
+
+<section class="app"><div class="wrap app-in">
+  <div>
+    <i>Certainly Popular</i>
+    <h2>Make your online shop easier with our mobile app</h2>
+    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+    <form id="appForm"><input type="email" placeholder="Your email address" required><button class="btn">SUBMIT</button></form>
+    <small id="appMsg"></small>
+  </div>
+  <div class="app-img">🧑🏾‍🍳🛍️</div>
+</div></section>
+
+<section class="wrap sec">
+  <h2 class="title"><i>Testimonial</i><span>What Our Customers Say</span></h2>
+  <p class="sub">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the</p>
+  <div class="tests">
+    <div class="test"><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the</p><div class="who"><b>Junita Mushenko</b><span>★★★★★</span><em>👩</em></div></div>
+    <div class="test"><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the</p><div class="who"><b>Junita Mushenko</b><span>★★★★★</span><em>👨</em></div></div>
+    <div class="test"><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the</p><div class="who"><b>Junita Mushenko</b><span>★★★★★</span><em>👩🏽</em></div></div>
+  </div>
+</section>
+
+<section class="wrap"><div class="sale">
+  <div class="big">50<small>%</small><br><span>OFF</span></div>
+  <div class="st"><h2>Organic Foods</h2><h3>Up To <b>50% OFF</b></h3></div>
+  <div class="se">🥑🥕🍅🥦</div>
+</div></section>
+
+<section class="insta"><div id="instaGrid"></div><a href="#" class="ig">📷 INSTAGRAM</a></section>
+
+<footer id="contact"><div class="wrap fgrid">
+  <div><h4>About Company</h4><a href="#" class="logo">🍃 Bihari<span>Brand</span></a><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text.</p>
+    <div class="soc"><a href="#">f</a><a href="#">t</a><a href="#">in</a><a href="#">◎</a></div></div>
+  <div><h4>Link</h4><a href="#">My account</a><a href="#">Checkout</a><a href="#">Wishlist</a><a href="#">Shopping Cart</a></div>
+  <div><h4>Information</h4><a href="#">About us</a><a href="#">Contact us</a><a href="#">About team</a><a href="#">Customer Support</a></div>
+  <div><h4>Store Information</h4><a href="#">Store Information</a><a href="#">About Store</a><a href="#">Bestsellers</a><a href="#">Latest Products</a></div>
+  <div><h4>Popular</h4><a href="#">Milk &amp; Flavoured Milk</a><a href="#">Butter and Margarine</a><a href="#">Eggs Substitutes</a><a href="#">Marmalades</a></div>
+  <div><h4>About Company</h4><p>📞 Call Us<br><b>1900888123</b></p><p>✉ Get Free Support<br><b>info@groccery.com</b></p></div>
+</div>
+<div class="copy">© Copyright 2023 | Grocery | All right reserved.</div></footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
