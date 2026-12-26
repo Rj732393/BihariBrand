@@ -73,6 +73,11 @@ body {
   color: #fff;
   padding: 20px 0;
   flex-shrink: 0;
+  position: sticky;   /* scroll par jagah par rahega */
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;   /* menu lamba ho to andar scroll */
+  align-self: flex-start;
 }
 .brand { font-size: 20px; font-weight: 700; padding: 0 22px 20px; }
 .brand span { color: #8bc34a; }

@@ -2,9 +2,31 @@ import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { api } from '../api.js';
 import ProductSlider from '../components/ProductSlider.jsx';
-import ProductImage from '../components/ProductImage.jsx';
 
 const features = [['🥗', 'Grocery'], ['🍲', 'Salads'], ['🛒', 'Cart Value'], ['🎧', 'Support']];
+
+// Hero ke static packets (admin ke products se koi lena-dena nahi)
+const heroPacks = [
+  { c1: '#e8a317', c2: '#b87a0a', em: '🥔', name: 'CHIPS' },
+  { c1: '#8b5a2b', c2: '#5e3b17', em: '🍪', name: 'COOKIES' },
+  { c1: '#c0392b', c2: '#8e271c', em: '🌶️', name: 'MASALA' },
+  { c1: '#2e7d32', c2: '#1b5e20', em: '🌿', name: 'MINT' },
+  { c1: '#1565c0', c2: '#0d47a1', em: '🍜', name: 'NOODLES' }
+];
+
+function HeroPack({ c1, c2, em, name }) {
+  return (
+    <svg viewBox="0 0 120 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label={name}>
+      <rect x="14" y="6" width="92" height="14" rx="2" fill={c2} />
+      <path d="M16 20H104L109 130H11Z" fill={c1} />
+      <rect x="12" y="130" width="96" height="14" rx="2" fill={c2} />
+      <rect x="22" y="26" width="8" height="98" fill="#fff" opacity=".22" />
+      <rect x="30" y="46" width="60" height="62" rx="10" fill="#fff" opacity=".92" />
+      <text x="60" y="80" fontSize="30" textAnchor="middle">{em}</text>
+      <text x="60" y="98" fontSize="8.5" fontWeight="700" textAnchor="middle" fill={c1} fontFamily="Poppins,sans-serif">{name}</text>
+    </svg>
+  );
+}
 
 export default function Home({ onAdd }) {
   const [data, setData] = useState({ categories: [], featured: [], latest: [] });
@@ -32,7 +54,9 @@ export default function Home({ onAdd }) {
             <button className="btn" onClick={() => navigate('/shop')}>SHOP NOW</button>
           </div>
           <div className="hero-img">
-            {data.latest.slice(0, 4).map((p) => <span className="hp" key={p.id}><ProductImage p={p} /></span>)}
+            {heroPacks.map((p) => (
+              <span className="hp" key={p.name}><HeroPack {...p} /></span>
+            ))}
           </div>
         </div>
         <div className="wrap"><div className="features">

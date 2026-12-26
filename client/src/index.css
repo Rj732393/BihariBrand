@@ -191,3 +191,80 @@ footer b{color:var(--t);font-size:13px}.fgrid p{margin-bottom:12px}
 .line button{padding:4px 12px;cursor:pointer}
 .stack{display:grid;gap:12px;max-width:480px}
 @media(max-width:700px){.detail{grid-template-columns:1fr}}
+/* ===== Sab images ek size ki ===== */
+
+/* Product card: home, category, search, similar */
+.prod .im {
+  height: 170px;
+  overflow: hidden;
+  background: #fff;
+}
+.prod .im img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Category cards */
+.cat .im {
+  overflow: hidden;
+}
+.cat .im img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Organic list ki chhoti image */
+.oi .im {
+  overflow: hidden;
+}
+.oi .im img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Product detail page ki badi image */
+.detail .im {
+  height: 380px;
+  overflow: hidden;
+  align-items: center;
+  background: #fff;
+  border: 1px solid var(--bd);
+}
+.detail .im img {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Emoji packet (SVG) box ke andar */
+.prod .im svg,
+.detail .im svg {
+  height: 90%;
+  width: auto;
+  max-width: 100%;
+}
+
+@media (max-width: 700px) {
+  .detail .im { height: 280px; }
+}
+
+/* Hero ke static packets: 5 ek line me */
+.hero-img {
+  max-width: none;
+  overflow: visible;
+}
+.hero-img .hp {
+  width: 100px;
+  height: 130px;
+  flex-shrink: 0;
+}
+.hero-img .hp svg {
+  width: 100%;
+  height: 100%;
+}
