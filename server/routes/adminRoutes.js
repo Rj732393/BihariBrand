@@ -4,6 +4,7 @@ import { categoryImageUpload, productImageUpload } from '../middleware/upload.js
 import * as categoryController from '../controllers/categorycontroller.js';
 import * as sellerController from '../controllers/sellercontroller.js';
 import * as productController from '../controllers/productcontroller.js';
+import * as settingsController from '../controllers/settingscontroller.js';
 
 const router = express.Router();
 
@@ -32,5 +33,9 @@ router.get('/products/:id', productController.getOne);
 router.post('/products', productImageUpload, productController.create);
 router.put('/products/:id', productImageUpload, productController.update);
 router.delete('/products/:id', productController.remove);
+
+// ---------- Site Settings ----------
+router.get('/settings', settingsController.read);
+router.put('/settings', settingsController.update);
 
 export default router;

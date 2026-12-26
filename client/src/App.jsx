@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Header from './components/Header.jsx';
+import { SettingsProvider } from './SettingsContext.jsx';
 import Footer from './components/Footer.jsx';
 import Home from './pages/Home.jsx';
 import Shop from './pages/Shop.jsx';
@@ -28,6 +29,7 @@ export default function App() {
   };
 
   return (
+    <SettingsProvider>
     <BrowserRouter>
       <Header cart={cart.reduce((n, i) => n + i.qty, 0)} />
       <Routes>
@@ -42,5 +44,6 @@ export default function App() {
       <Footer />
       <div className={'toast' + (toast ? ' show' : '')}>{toast}</div>
     </BrowserRouter>
+    </SettingsProvider>
   );
 }

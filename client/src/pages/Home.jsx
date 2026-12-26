@@ -1,9 +1,8 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { useSettings } from '../SettingsContext.jsx';
 import { api } from '../api.js';
 import ProductSlider from '../components/ProductSlider.jsx';
-
-const features = [['🥗', 'Grocery'], ['🍲', 'Salads'], ['🛒', 'Cart Value'], ['🎧', 'Support']];
 
 // Hero ke static packets (admin ke products se koi lena-dena nahi)
 const heroPacks = [
@@ -30,6 +29,7 @@ function HeroPack({ c1, c2, em, name }) {
 
 export default function Home({ onAdd }) {
   const [data, setData] = useState({ categories: [], featured: [], latest: [] });
+  const { hero, features } = useSettings();
   const navigate = useNavigate();
   const [filter, setFilter] = useState({ category: '' });
   const onShow = (next) => { setFilter({ category: '', ...next }); document.getElementById('shop')?.scrollIntoView({ behavior: 'smooth' }); };
@@ -49,9 +49,9 @@ export default function Home({ onAdd }) {
       <section className="hero">
         <div className="wrap hero-in">
           <div className="hero-text">
-            <h1>Tasty Packed <em>Snacks</em></h1>
-            <p>Bihar ke mashhoor swaad, seedhe aapke ghar tak.</p>
-            <button className="btn" onClick={() => navigate('/shop')}>SHOP NOW</button>
+            <h1>{hero.title} <em>{hero.highlight}</em></h1>
+            <p>{hero.text}</p>
+            <button className="btn" onClick={() => navigate('/shop')}>{hero.button}</button>
           </div>
           <div className="hero-img">
             {heroPacks.map((p) => (
@@ -60,7 +60,7 @@ export default function Home({ onAdd }) {
           </div>
         </div>
         <div className="wrap"><div className="features">
-          {features.map(([icon, title]) => <div key={title}><span>{icon}</span><b>{title}</b><small>Fresh grocery delivered</small></div>)}
+          {features.map((f) => <div key={f.title}><span>{f.icon}</span><b>{f.title}</b><small>{f.text}</small></div>)}
         </div></div>
       </section>
 
