@@ -6,6 +6,7 @@ const links = [
   { to: '/categories', label: 'Categories' },
   { to: '/products', label: 'Products' },
   { to: '/sellers', label: 'Sellers' },
+  { to: '/settings', label: 'Site Settings' },
   { to: '/orders', label: 'Orders' },
   { to: '/customers', label: 'Customers' }
 ];

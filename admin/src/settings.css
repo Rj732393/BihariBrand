@@ -1,0 +1,5 @@
+.settings .card{padding:18px;margin-bottom:16px}.settings h3{margin-bottom:12px}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sf{display:grid;gap:4px;font-size:13px;color:#555}
+.settings input,.settings textarea{width:100%;padding:9px 11px;border:1px solid #ccd2d9;border-radius:8px;font:inherit}
+.srow{display:flex;gap:8px;margin-bottom:8px}
+@media(max-width:700px){.sgrid{grid-template-columns:1fr}}

@@ -7,6 +7,7 @@ import CategoryList from './pages/categories/CategoryList.jsx';
 import SellerList from './pages/sellers/SellerList.jsx';
 import ProductList from './pages/products/ProductList.jsx';
 import ProductForm from './pages/products/ProductForm.jsx';
+import Settings from './pages/Settings.jsx';
 
 function ComingSoon({ title }) {
   return (
@@ -35,6 +36,7 @@ export default function App() {
         <Route path="/products/new" element={<ProductForm />} />
         <Route path="/products/:id/edit" element={<ProductForm />} />
         <Route path="/sellers" element={<SellerList />} />
+        <Route path="/settings" element={<Settings />} />
         <Route path="/orders" element={<ComingSoon title="Orders" />} />
         <Route path="/customers" element={<ComingSoon title="Customers" />} />
       </Route>
